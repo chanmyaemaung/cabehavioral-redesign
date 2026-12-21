@@ -179,10 +179,22 @@
     }, 6000);
   }
   function pickStage(i) { stageNow = i; setStage(i); stageQueue(); }
+  // A click brings the photo into view when the level names sit above it (the arc, and phones).
+  var stagePhoto = $('.r4-path .stage-photo');
+  function showStagePhoto() {
+    if (!stagePhoto) return;
+    var r = stagePhoto.getBoundingClientRect();
+    if (r.bottom > window.innerHeight || r.top < 0) stagePhoto.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
+  }
+  $$('[data-stage-step]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      pickStage((stageNow + Number(b.getAttribute('data-stage-step')) + stages.length) % stages.length);
+    });
+  });
   stages.forEach(function (s, i) {
     var b = $('button', s);
     s.addEventListener('mouseenter', function () { pickStage(i); });
-    s.addEventListener('click', function () { pickStage(i); });
+    s.addEventListener('click', function () { pickStage(i); showStagePhoto(); });
     if (b) b.addEventListener('focus', function () { pickStage(i); });
   });
   if (pathEl && figs.length) {
@@ -194,7 +206,7 @@
     pathBody.addEventListener('focusin', function () { stageHeld = true; stageStop(); });
     pathBody.addEventListener('focusout', function (e) { if (!pathBody.contains(e.relatedTarget)) { stageHeld = false; stageQueue(); } });
     if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (en) { stageSeen = en[0].isIntersecting; stageQueue(); }, { threshold: 0.35 }).observe(pathBody);
+      new IntersectionObserver(function (en) { stageSeen = en[0].isIntersecting; stageQueue(); }, { threshold: 0.5 }).observe(stagePhoto || pathBody);
     }
   }
 
