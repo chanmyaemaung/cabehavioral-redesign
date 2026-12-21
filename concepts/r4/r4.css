@@ -34,7 +34,9 @@
   opacity: 1; visibility: visible; transform: none; transition: opacity .2s, transform .25s var(--ease), visibility 0s;
 }
 .r4-nav .r4-sub a { display: flex; width: 100%; min-height: 44px; padding: 0 14px; border-radius: 12px; font-size: 15px; }
-.r4-nav .r4-sub a:hover { background: var(--mist); }
+.r4-nav .r4-sub a, .r4-nav .r4-sub a.is-current { color: var(--ink); background: none; }
+.r4-nav .r4-sub a:hover, .r4-nav .r4-sub a.is-current:hover, .r4-nav .r4-sub a:focus-visible { color: var(--navy); background: var(--mist); }
+.r4-nav .r4-sub a[aria-current="page"] { color: var(--navy); font-weight: 600; }
 
 /* ---------- Hero: slow zoom, seals, insurance on the first screen ---------- */
 .r4-hero {

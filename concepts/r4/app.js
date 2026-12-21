@@ -200,6 +200,19 @@
 
   // Round 4: residence mosaic. A thumbnail (or the arrows) puts its photo in the big frame;
   // the photos also rotate in by themselves every 5 seconds, with the same waits as above.
+  // Round 4 hero: the photo drifts slower than the page as it scrolls (parallax), on top of the slow zoom
+  var heroImg = $('.r4-hero .hero__img');
+  if (heroImg && !reduce) {
+    var heroBox = heroImg.closest('.r4-hero'), ticking = false;
+    var drift = function () {
+      ticking = false;
+      var y = Math.min(Math.max(window.scrollY, 0), heroBox.offsetHeight + 200);
+      heroImg.style.translate = '0 ' + (y * 0.22).toFixed(1) + 'px';
+    };
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(drift); } }, { passive: true });
+    drift();
+  }
+
   $$('[data-gal]').forEach(function (gal) {
     var gFigs = $$('.r4-gal__fig', gal);
     var gThumbs = $$('.r4-gal__thumb', gal);

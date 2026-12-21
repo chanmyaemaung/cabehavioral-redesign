@@ -12,7 +12,7 @@
   var KEY = 'cbh-switcher-hidden';
 
   var css = [
-    '.vsw{position:fixed;left:16px;top:140px;z-index:90;display:flex;align-items:center;gap:4px;padding:5px;background:rgba(23,42,56,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;box-shadow:0 14px 34px -12px rgba(0,0,0,.55);font:600 13px/1 Roboto,system-ui,sans-serif;max-width:calc(100vw - 24px);transition:opacity .2s,transform .2s}',
+    '.vsw{position:fixed;left:16px;top:140px;z-index:45;display:flex;align-items:center;gap:4px;padding:5px;background:rgba(23,42,56,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;box-shadow:0 14px 34px -12px rgba(0,0,0,.55);font:600 13px/1 Roboto,system-ui,sans-serif;max-width:calc(100vw - 24px);transition:opacity .2s,transform .2s}',
     '.vsw a,.vsw button{display:inline-flex;align-items:center;min-height:36px;padding:0 13px;border-radius:999px;color:#DCE5EC;text-decoration:none;border:0;background:transparent;font:inherit;cursor:pointer;white-space:nowrap}',
     '.vsw a:hover,.vsw button:hover{background:rgba(255,255,255,.1);color:#fff}',
     '.vsw a[aria-current=page]{background:#FFB628;color:#172A38}',
