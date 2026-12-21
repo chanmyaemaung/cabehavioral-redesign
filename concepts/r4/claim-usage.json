@@ -1,0 +1,811 @@
+{
+  "usages": [
+    {
+      "claim_id": "name",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "California Behavioral Health"
+    },
+    {
+      "claim_id": "tagline",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Empowered Treatment"
+    },
+    {
+      "claim_id": "phone",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "(888) 355-1676"
+    },
+    {
+      "claim_id": "hours",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Open 24/7"
+    },
+    {
+      "claim_id": "accepting",
+      "files": [
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "Accepting New Patients"
+    },
+    {
+      "claim_id": "email",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "info@cabehavioral.com"
+    },
+    {
+      "claim_id": "address",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "37066 Bankside Dr, Cathedral City, CA 92234"
+    },
+    {
+      "claim_id": "region",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Cathedral City, near Palm Springs"
+    },
+    {
+      "claim_id": "region-airport",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "admissions.html"
+      ],
+      "rendered_text": "a short drive from Palm Springs International Airport"
+    },
+    {
+      "claim_id": "anthem",
+      "files": [
+        "index-v2.html",
+        "index-v3.html",
+        "admissions.html"
+      ],
+      "rendered_text": "In Network With Anthem Starting Feb. 1"
+    },
+    {
+      "claim_id": "ins-list",
+      "files": [
+        "index-v2.html",
+        "index-v3.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Aetna, Anthem, Blue Cross Blue Shield, Cigna, Magellan, MultiPlan, Optum, TRICARE, UnitedHealthcare"
+    },
+    {
+      "claim_id": "verify",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Verify Insurance"
+    },
+    {
+      "claim_id": "assessment",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Free Assessment"
+    },
+    {
+      "claim_id": "same-day",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "same-day assessments"
+    },
+    {
+      "claim_id": "self-pay",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "financing and payment plans"
+    },
+    {
+      "claim_id": "non12",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "non 12-step"
+    },
+    {
+      "claim_id": "evidence",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "evidence-based"
+    },
+    {
+      "claim_id": "residents",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "Residents"
+    },
+    {
+      "claim_id": "study",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Vista Research Group"
+    },
+    {
+      "claim_id": "study-window",
+      "files": [
+        "residential-treatment.html"
+      ],
+      "rendered_text": "patients discharged between 2020 and 2024"
+    },
+    {
+      "claim_id": "o-abst",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "44%"
+    },
+    {
+      "claim_id": "o-mh",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "81%"
+    },
+    {
+      "claim_id": "o-mh-base",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "12%"
+    },
+    {
+      "claim_id": "o-house",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "93"
+    },
+    {
+      "claim_id": "o-er",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "53%"
+    },
+    {
+      "claim_id": "cr-tjc",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "The Joint Commission Gold Seal of Approval"
+    },
+    {
+      "claim_id": "cr-dhcs",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "California Department of Health Care Services (DHCS)"
+    },
+    {
+      "claim_id": "cr-legit",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "LegitScript-certified"
+    },
+    {
+      "claim_id": "cr-eapa",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Employee Assistance Professionals Association (EAPA)"
+    },
+    {
+      "claim_id": "cr-atac",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Addiction Treatment Advocacy Coalition (ATAC)"
+    },
+    {
+      "claim_id": "cr-eit",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Excellence in Treatment 2024"
+    },
+    {
+      "claim_id": "svc-medical-detox",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Medical Detox"
+    },
+    {
+      "claim_id": "svc-residential-treatment-center",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Residential Treatment"
+    },
+    {
+      "claim_id": "svc-medication-assisted-treatment",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Medication-Assisted Treatment (MAT)"
+    },
+    {
+      "claim_id": "svc-partial-hospitalization-program",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Partial Hospitalization Program"
+    },
+    {
+      "claim_id": "svc-intensive-outpatient-program",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Intensive Outpatient Program"
+    },
+    {
+      "claim_id": "svc-dual-diagnosis",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Dual Diagnosis"
+    },
+    {
+      "claim_id": "svc-cognitive-behavioral-therapy",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Cognitive Behavioral Therapy (CBT)"
+    },
+    {
+      "claim_id": "svc-dialectical-behavior-therapy",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Dialectical Behavior Therapy (DBT)"
+    },
+    {
+      "claim_id": "svc-individual-therapy",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Individual therapy"
+    },
+    {
+      "claim_id": "svc-group-therapy",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "group therapy"
+    },
+    {
+      "claim_id": "svc-holistic",
+      "files": [
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Holistic"
+    },
+    {
+      "claim_id": "svc-equine-therapy",
+      "files": [
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Equine Therapy"
+    },
+    {
+      "claim_id": "svc-alcohol",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Alcoholism"
+    },
+    {
+      "claim_id": "svc-drug",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Drug Addiction"
+    },
+    {
+      "claim_id": "svc-emdr",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "EMDR"
+    },
+    {
+      "claim_id": "am-rooms",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html",
+        "admissions.html"
+      ],
+      "rendered_text": "Private rooms & en-suite bathrooms"
+    },
+    {
+      "claim_id": "am-chef",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Chef-prepared meals"
+    },
+    {
+      "claim_id": "am-pool",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Swimming pool & outdoor lounge areas"
+    },
+    {
+      "claim_id": "am-gym",
+      "files": [
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Fitness center / gym"
+    },
+    {
+      "claim_id": "am-family",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Family therapy involvement"
+    },
+    {
+      "claim_id": "am-trauma",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Trauma-informed care"
+    },
+    {
+      "claim_id": "p-legere",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "Melissa Legere"
+    },
+    {
+      "claim_id": "p-legere-role",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "COO & Co-founder, LMFT"
+    },
+    {
+      "claim_id": "p-delvacchio",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "Paul Del Vacchio"
+    },
+    {
+      "claim_id": "p-delvacchio-role",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "CEO & Co-founder"
+    },
+    {
+      "claim_id": "p-alvarez",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Amber Alvarez"
+    },
+    {
+      "claim_id": "p-alvarez-role",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Nursing Supervisor"
+    },
+    {
+      "claim_id": "p-alva",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Alejandro Alva, MD"
+    },
+    {
+      "claim_id": "p-alva-role",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Psychiatry and Family Medicine"
+    },
+    {
+      "claim_id": "p-caballero",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Christine Caballero"
+    },
+    {
+      "claim_id": "p-caballero-role",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Lead LVN"
+    },
+    {
+      "claim_id": "p-donahue",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "William Donahue"
+    },
+    {
+      "claim_id": "p-donahue-role",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Therapist"
+    },
+    {
+      "claim_id": "p-penaloza",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Leslie Penaloza"
+    },
+    {
+      "claim_id": "p-penaloza-role",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Group Facilitator"
+    },
+    {
+      "claim_id": "p-cisneros",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Tony Cisneros"
+    },
+    {
+      "claim_id": "p-cisneros-role",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Executive Chef"
+    },
+    {
+      "claim_id": "p-legere-exp",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "12 plus years of experience"
+    },
+    {
+      "claim_id": "rv-jennifer",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "One on one sessions with my therapists were fitted to my needs. Comfortable living quarters and the chef’s made wonderful meals."
+    },
+    {
+      "claim_id": "rv-jennifer-name",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html",
+        "residential-treatment.html"
+      ],
+      "rendered_text": "Jennifer E."
+    },
+    {
+      "claim_id": "rv-kelly",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "She felt comfortable, cared for, and was surrounded by professionals who truly care."
+    },
+    {
+      "claim_id": "rv-kelly-name",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "Kelly Litynski"
+    },
+    {
+      "claim_id": "rv-jose",
+      "files": [
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "I never feel judged, I’m able to be open and vulnerable."
+    },
+    {
+      "claim_id": "rv-jose-name",
+      "files": [
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "Jose C."
+    },
+    {
+      "claim_id": "rv-andy",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "I had tried numerous 12 step programs and always experienced somewhere that I always struggled to relate with. Once I arrived at California Behavioral Health, they welcomed me with open arms."
+    },
+    {
+      "claim_id": "rv-andy-name",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "Andy W."
+    },
+    {
+      "claim_id": "rv-lawrence",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "The staff are incredibly caring, kind and it’s apparent it’s GENUINE."
+    },
+    {
+      "claim_id": "rv-lawrence-name",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "Lawrence R."
+    },
+    {
+      "claim_id": "rv-michael",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "From the first day I got here I felt comfortable and safe."
+    },
+    {
+      "claim_id": "rv-michael-name",
+      "files": [
+        "index.html",
+        "index-v2.html",
+        "index-v3.html"
+      ],
+      "rendered_text": "Michael W."
+    }
+  ]
+}
